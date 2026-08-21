@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gigantes del sonido</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #111;
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #000000;
+            padding: 15px 0;
+            z-index: 1000;
+            border-bottom: 2px solid #333;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        /* PORTADA */
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+
+            background: linear-gradient(
+                rgba(0,0,0,0.65),
+                rgba(0,0,0,0.85)
+            ),
+            url("https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b")
+            center/cover;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            max-width: 700px;
+        }
+
+        /* SECCIONES */
+
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+        }
+
+        section h2 {
+            font-size: 45px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        section p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .artist {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* TARJETAS */
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .card {
+            width: 280px;
+            background-color: #1d1d1d;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #ffcc00;
+        }
+
+        .card h3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #ffcc00;
+            color: black;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        /* ARTISTAS */
+
+        #bruno {
+            background-color: #171717;
+        }
+
+        #michael {
+            background-color: #101010;
+        }
+
+        #calamaro {
+            background-color: #191919;
+        }
+
+        #Coldplay {
+            background-color: #191919;
+        }
+
+        /* TIMELINE */
+
+        .timeline {
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        .timeline-item {
+            border-left: 3px solid #ffcc00;
+            padding: 15px 25px;
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h3 {
+            color: #ffcc00;
+            margin-bottom: 5px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #050505;
+            color: #aaa;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            nav ul {
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            section {
+                padding: 80px 6%;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#bruno">Bruno Mars</a></li>
+            <li><a href="#michael">Michael Jackson</a></li>
+            <li><a href="#calamaro">Andrés Calamaro</a></li>
+            <li><a href="#Coldplay">Coldplay</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- PORTADA -->
+
+    <header class="hero" id="inicio">
+
+        <h1>Gigantes del Sonido</h1>
+
+        <p>
+            Un recorrido por la vida, la carrera y el legado
+            de algunos de los artistas más importantes de la música.
+        </p>
+
+    </header>
+
+
+    <!-- ARTISTAS -->
+
+    <section>
+
+        <h2>Artistas</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Bruno Mars</h3>
+
+                <p>
+                    Cantante, compositor y productor estadounidense
+                    conocido por su mezcla de pop, funk, R&B y soul.
+                </p>
+
+                <a href="#bruno">Ver historia</a>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Michael Jackson</h3>
+
+                <p>
+                    Uno de los artistas más influyentes de la historia
+                    de la música y conocido mundialmente como el
+                    "Rey del Pop".
+                </p>
+
+                <a href="#michael">Ver historia</a>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Andrés Calamaro</h3>
+
+                <p>
+                    Cantautor y músico argentino, integrante de Los
+                    Abuelos de la Nada y Los Rodríguez.
+                </p>
+
+                <a href="#calamaro">Ver historia</a>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Coldplay</h3>
+
+                <p>
+                    Coldplay es una banda británica de 1997.
+                    Formada por: Chris Martin, Jonny Buckland, Guy Berryman y Will Champion
+                </p>
+
+                <a href="#Coldplay">Ver historia</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BRUNO MARS -->
+
+    <section id="bruno">
+
+        <div class="artist">
+
+            <h2>Bruno Mars</h2>
+
+            <p>
+                Bruno Mars, cuyo nombre real es Peter Gene Hernandez,
+                nació el 8 de octubre de 1985 en Honolulu, Hawái.
+            </p>
+
+            <p>
+                Desde pequeño estuvo relacionado con la música gracias
+                a su familia. Durante su juventud comenzó a desarrollar
+                sus habilidades como cantante, compositor y músico.
+            </p>
+
+            <p>
+                Antes de convertirse en una estrella mundial, Mars
+                trabajó como compositor para otros artistas.
+                Posteriormente comenzó su carrera como solista.
+            </p>
+
+            <p>
+                Su éxito internacional llegó con canciones como
+                "Just the Way You Are", "Grenade" y "Locked Out of Heaven".
+                Su estilo combina elementos del pop, funk, soul,
+                R&B y música disco.
+            </p>
+
+            <p>
+                Con el paso de los años se convirtió en uno de los
+                artistas pop más reconocidos de su generación.
+            </p>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h3>1985</h3>
+                    <p>Nace en Honolulu, Hawái.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2010</h3>
+                    <p>Lanza su primer álbum de estudio, <i>Doo-Wops & Hooligans</i>.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2012</h3>
+                    <p>Lanza <i>Unorthodox Jukebox</i>.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2016</h3>
+                    <p>Lanza <i>24K Magic</i>.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MICHAEL JACKSON -->
+
+    <section id="michael">
+
+        <div class="artist">
+
+            <h2>Michael Jackson</h2>
+
+            <p>
+                Michael Joseph Jackson nació el 29 de agosto de 1958
+                en Gary, Indiana, Estados Unidos.
+            </p>
+
+            <p>
+                Comenzó su carrera musical desde niño como integrante
+                de The Jackson 5 junto a sus hermanos.
+            </p>
+
+            <p>
+                Con el tiempo inició una exitosa carrera como solista.
+                Su álbum <i>Thriller</i>, publicado en 1982, se convirtió
+                en uno de los discos más importantes y exitosos de la
+                historia de la música.
+            </p>
+
+            <p>
+                Jackson también destacó por sus espectáculos,
+                coreografías y videoclips. Su forma de bailar,
+                especialmente su famoso "moonwalk", se convirtió
+                en una de sus características más reconocibles.
+            </p>
+
+            <p>
+                Su influencia alcanzó a numerosas generaciones
+                de músicos y artistas de todo el mundo.
+            </p>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h3>1958</h3>
+                    <p>Nace Michael Jackson en Gary, Indiana.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1960s</h3>
+                    <p>Comienza su carrera con The Jackson 5.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1979</h3>
+                    <p>Lanza el álbum <i>Off the Wall</i>.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1982</h3>
+                    <p>Lanza <i>Thriller</i>.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1991</h3>
+                    <p>Lanza <i>Dangerous</i>.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ANDRÉS CALAMARO -->
+
+    <section id="calamaro">
+
+        <div class="artist">
+
+            <h2>Andrés Calamaro</h2>
+
+            <p>
+                Andrés Calamaro nació el 22 de agosto de 1961
+                en Buenos Aires, Argentina.
+            </p>
+
+            <p>
+                Desde joven se interesó por la música y comenzó
+                a desarrollar una carrera como músico y compositor.
+            </p>
+
+            <p>
+                Formó parte de Los Abuelos de la Nada, una de las
+                bandas fundamentales del rock argentino de los años
+                80.
+            </p>
+
+            <p>
+                Posteriormente se trasladó a España y formó
+                Los Rodríguez junto a Ariel Rot y otros músicos.
+                El grupo tuvo un importante éxito en el mundo
+                hispanohablante.
+            </p>
+
+            <p>
+                Más adelante continuó con una extensa carrera
+                como solista, convirtiéndose en una figura
+                fundamental del rock en español.
+            </p>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h3>1961</h3>
+                    <p>Nace en Buenos Aires, Argentina.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1980s</h3>
+                    <p>Forma parte de Los Abuelos de la Nada.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1990s</h3>
+                    <p>Forma Los Rodríguez en España.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1997</h3>
+                    <p>Lanza el álbum <i>Alta Suciedad</i>.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        <!-- Coldplay -->
+
+    <section id="Coldplay">
+
+        <div class="artist">
+
+            <h2>Coldplay</h2>
+
+            <p>
+                Coldplay se fundó en Londres, capital del Reino Unido, en 1997
+            </p>
+
+            <p>
+                Está compuesta por el vocalista y pianista Chris Martin, 
+                el guitarrista Jonny Buckland, el bajista Guy Berryman 
+                y el baterista Will Champion, además de Phil Harvey como su mánager.
+            </p>
+
+            <p>
+                Los integrantes de la banda se conocieron en la University College de Londres.
+                Primero se hicieron llamar Big Fat Noises y luego Starfish, 
+                hasta definir el nombre actual. Tras publicar de manera independiente el EP Safety (1998),
+                firmaron con Parlophone en 1999 y lanzaron su primer álbum, 
+                Parachutes (2000), que incluyó el sencillo «Yellow», 
+                con el que alcanzaron la fama.
+            </p>
+
+            <p>
+                Con más de 160 millones de álbumes vendidos en todo el mundo, 
+                Coldplay figura entre los artistas más exitosos de la historia. 
+                Fue la primera banda en alcanzar 90 millones de oyentes mensuales en 
+                Spotify y la cadena Fuse los incluyó entre los músicos más premiados, 
+                al mantener el récord de mayor número de premios Brit obtenidos por un grupo.
+            </p>
+
+            <p>
+                Se consolidaron como una de las bandas britanicas más influyentes de la historia
+                por detras de The Beatles y Queen.
+            </p>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h3>1997</h3>
+                    <p>Nace en Londres, Reino Unido.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1998</h3>
+                    <p>Sacan de manera independiente EP Safety.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>1999</h3>
+                    <p>Sacan su primer albúm, Parachutes, que incluyo el sencillo Yellow.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>2010s</h3>
+                    <p>Se convierten en una de las bandas más escuchadas de la historia.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Gigantes del Sonido
+        </p>
+
+        <p>
+            Bruno Mars • Michael Jackson • Andrés Calamaro • Coldplay
+        </p>
+
+    </footer>
+
+</body>
+</html>
